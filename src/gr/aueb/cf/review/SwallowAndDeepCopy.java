@@ -66,5 +66,7 @@ public class SwallowAndDeepCopy {
                 destinationArr[i][j] = arr[i][j];
             }
         }
+
+        return destinationArr;
     }
 }
